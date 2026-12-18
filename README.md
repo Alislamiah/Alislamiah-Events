@@ -1,2 +1,343 @@
-# Alislamiah-Events
-Explore Alislamiah events
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#07111f">
+<title>Alislamiah Events</title>
+<link rel="icon" href="Alislamiah-Events.png">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Segoe UI,Arial,sans-serif;
+}
+
+body{
+  min-height:100vh;
+  color:#fff;
+  background:
+    radial-gradient(ellipse at 15% 5%,#123c70 0%,transparent 40%),
+    radial-gradient(ellipse at 90% 55%,#102b50 0%,transparent 42%),
+    #050b16;
+}
+
+.container{
+  width:min(1050px,92%);
+  margin:auto;
+  padding:35px 0 60px;
+}
+
+.header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:20px;
+  padding:20px 0 28px;
+  border-bottom:1px solid #ffffff16;
+  margin-bottom:35px;
+}
+
+.brand{
+  display:flex;
+  align-items:center;
+  gap:15px;
+}
+
+.brand img{
+  width:62px;
+  height:62px;
+  object-fit:contain;
+  border-radius:17px;
+}
+
+.brand h1{
+  font-size:23px;
+  font-weight:750;
+  letter-spacing:-.5px;
+}
+
+.brand p{
+  color:#83baff;
+  font-size:12px;
+  margin-top:5px;
+  letter-spacing:1px;
+}
+
+.language{
+  background:#101e32;
+  color:white;
+  border:1px solid #29466b;
+  padding:12px 17px;
+  border-radius:12px;
+  outline:none;
+  font-size:14px;
+  cursor:pointer;
+}
+
+.hero{
+  margin-bottom:30px;
+}
+
+.hero .tag{
+  color:#55b6ff;
+  font-size:12px;
+  letter-spacing:2px;
+  font-weight:bold;
+  margin-bottom:12px;
+}
+
+.hero h2{
+  font-size:30px;
+  margin-bottom:10px;
+}
+
+.hero p{
+  color:#8fa9c7;
+  font-size:14px;
+  line-height:1.8;
+}
+
+.events{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:23px;
+}
+
+.event{
+  background:linear-gradient(145deg,#11233a,#0a1525);
+  border:1px solid #ffffff12;
+  border-radius:20px;
+  overflow:hidden;
+  transition:.25s;
+}
+
+.event:hover{
+  transform:translateY(-4px);
+  border-color:#328cff70;
+  box-shadow:0 15px 40px #0005;
+}
+
+.event-image{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+  display:block;
+  background:#142944;
+}
+
+.event-content{
+  padding:22px;
+}
+
+.event-number{
+  display:inline-block;
+  color:#65baff;
+  background:#1685ff19;
+  border:1px solid #258cff35;
+  padding:6px 11px;
+  border-radius:7px;
+  font-size:11px;
+  font-weight:bold;
+  margin-bottom:14px;
+}
+
+.event h3{
+  font-size:19px;
+  line-height:1.65;
+  margin-bottom:11px;
+}
+
+.event p{
+  font-size:14px;
+  line-height:1.9;
+  color:#a4b8d0;
+}
+
+.footer{
+  text-align:center;
+  margin-top:45px;
+  padding-top:25px;
+  border-top:1px solid #ffffff12;
+  color:#657e9b;
+  font-size:12px;
+}
+
+@media(max-width:650px){
+  .container{width:92%;padding-top:20px}
+  .header{gap:17px}
+  .brand h1{font-size:19px}
+  .brand img{width:52px;height:52px}
+  .hero h2{font-size:25px}
+  .events{grid-template-columns:1fr}
+  .event-image{height:205px}
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+  <header class="header">
+    <div class="brand">
+      <img src="Alislamiah-Events.png" alt="Alislamiah Events">
+      <div>
+        <h1>Explore Alislamiah Events</h1>
+        <p>DISCOVER WHAT'S NEW</p>
+      </div>
+    </div>
+
+    <select class="language" id="language">
+      <option value="en">🇬🇧 English</option>
+      <option value="ar">🇩🇿 العربية</option>
+      <option value="fr">🇫🇷 Français</option>
+    </select>
+  </header>
+
+  <section class="hero">
+    <div class="tag" id="tag">ALISLAMIAH NETWORK</div>
+    <h2 id="heading">Latest Events & Announcements</h2>
+    <p id="subtitle">Discover the latest launches, updates and innovations across Alislamiah.</p>
+  </section>
+
+  <main class="events" id="events"></main>
+
+  <footer class="footer" id="footer">
+    © Alislamiah Network — All Rights Reserved
+  </footer>
+
+</div>
+
+<script>
+const translations = {
+  en:{
+    tag:"ALISLAMIAH NETWORK",
+    heading:"Latest Events & Announcements",
+    subtitle:"Discover the latest launches, updates and innovations across Alislamiah.",
+    footer:"© Alislamiah Network — All Rights Reserved",
+    events:[
+      {
+        title:"Alislamiah launches GemalotGo AI model",
+        description:"The Alislamiah network introduces GemalotGo, its powerful AI model designed for developers and programmers, available through Alislamiah API Studio.",
+        category:"AI & DEVELOPMENT"
+      },
+      {
+        title:"New On Alislamiah AI Browser",
+        description:"Try Gemalot in Alislamiah AI Browser and summarize webpages. Discover a smarter browsing experience with AI-powered assistance.",
+        category:"NEW FEATURE"
+      },
+      {
+        title:"Coming Soon: Eisen Calculator",
+        description:"An upcoming update will introduce Eisen Calculator, bringing new calculation tools and features to the Alislamiah ecosystem.",
+        category:"UPCOMING UPDATE"
+      },
+      {
+        title:"Midad Beta Is Coming Soon",
+        description:"Get ready for Midad Beta! Amazing tools, powerful features and advanced programming services are getting closer to launch.",
+        category:"COMING SOON"
+      }
+    ]
+  },
+
+  ar:{
+    tag:"شبكة ALISLAMIAH",
+    heading:"آخر الأحداث والإعلانات",
+    subtitle:"اكتشف أحدث الإطلاقات والتحديثات والابتكارات في شبكة Alislamiah.",
+    footer:"© شبكة Alislamiah — جميع الحقوق محفوظة",
+    events:[
+      {
+        title:"شبكة Alislamiah تطلق نموذج الذكاء الاصطناعي GemalotGo",
+        description:"تقدم شبكة Alislamiah نموذج GemalotGo القوي للذكاء الاصطناعي، والمصمم خصيصاً للمطورين والمبرمجين عبر منصة Alislamiah API Studio.",
+        category:"الذكاء الاصطناعي والتطوير"
+      },
+      {
+        title:"جديد على متصفح Alislamiah AI",
+        description:"جرّب Gemalot داخل متصفح Alislamiah AI واستمتع بإمكانية تلخيص صفحات الويب واكتشاف تجربة تصفح أكثر ذكاءً.",
+        category:"ميزة جديدة"
+      },
+      {
+        title:"قريباً: Eisen Calculator",
+        description:"تحديث قادم سيشمل Eisen Calculator، مع أدوات وخصائص جديدة للحساب ضمن منظومة Alislamiah.",
+        category:"تحديث قادم"
+      },
+      {
+        title:"اقترب موعد إطلاق Midad Beta",
+        description:"استعدوا لإطلاق Midad Beta! أدوات رائعة ومفاتيح قوية وخدمات برمجية متقدمة ومعقدة، قريباً.",
+        category:"قريباً"
+      }
+    ]
+  },
+
+  fr:{
+    tag:"RÉSEAU ALISLAMIAH",
+    heading:"Derniers événements et annonces",
+    subtitle:"Découvrez les derniers lancements, mises à jour et innovations d'Alislamiah.",
+    footer:"© Réseau Alislamiah — Tous droits réservés",
+    events:[
+      {
+        title:"Alislamiah lance le modèle d'IA GemalotGo",
+        description:"Le réseau Alislamiah présente GemalotGo, son puissant modèle d'intelligence artificielle conçu pour les développeurs et les programmeurs, disponible dans Alislamiah API Studio.",
+        category:"IA ET DÉVELOPPEMENT"
+      },
+      {
+        title:"Nouveauté sur Alislamiah AI Browser",
+        description:"Essayez Gemalot dans Alislamiah AI Browser et résumez les pages Web. Découvrez une expérience de navigation plus intelligente grâce à l'IA.",
+        category:"NOUVELLE FONCTIONNALITÉ"
+      },
+      {
+        title:"Bientôt : Eisen Calculator",
+        description:"Une prochaine mise à jour intégrera Eisen Calculator, avec de nouveaux outils et fonctionnalités de calcul dans l'écosystème Alislamiah.",
+        category:"MISE À JOUR À VENIR"
+      },
+      {
+        title:"Le lancement de Midad Beta approche",
+        description:"Préparez-vous pour Midad Beta ! Des outils impressionnants, des fonctionnalités puissantes et des services de programmation avancés arrivent bientôt.",
+        category:"BIENTÔT DISPONIBLE"
+      }
+    ]
+  }
+};
+
+function render(lang){
+  const data=translations[lang];
+
+  document.documentElement.lang=lang;
+  document.documentElement.dir=lang==="ar"?"rtl":"ltr";
+
+  document.getElementById("tag").textContent=data.tag;
+  document.getElementById("heading").textContent=data.heading;
+  document.getElementById("subtitle").textContent=data.subtitle;
+  document.getElementById("footer").textContent=data.footer;
+
+  document.getElementById("events").innerHTML=
+    data.events.map((event,index)=>`
+      <article class="event">
+        <img class="event-image"
+             src="${index+1}.png"
+             alt="${event.title}"
+             loading="lazy">
+        <div class="event-content">
+          <span class="event-number">${event.category}</span>
+          <h3>${event.title}</h3>
+          <p>${event.description}</p>
+        </div>
+      </article>
+    `).join("");
+}
+
+const language=document.getElementById("language");
+
+language.value=localStorage.getItem("alislamiah_events_language")||"en";
+render(language.value);
+
+language.addEventListener("change",()=>{
+  localStorage.setItem("alislamiah_events_language",language.value);
+  render(language.value);
+});
+</script>
+</body>
+</html>
