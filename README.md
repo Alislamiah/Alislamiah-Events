@@ -240,7 +240,12 @@ const translations = {
         title: "Midad Beta Is Coming Soon",
         description: "Get ready for Midad Beta! Amazing tools, powerful features and advanced programming services are getting closer to launch.",
         category: "COMING SOON"
-      }
+      },
+{
+  title: "Alislamiah Geloty Conference",
+  description: "Stay tuned for the Alislamiah Geloty Conference, coming soon at 6:30 PM.",
+  category: "UPCOMING CONFERENCE"
+},
     ]
   },
 
@@ -270,7 +275,12 @@ const translations = {
         title: "اقترب موعد إطلاق Midad Beta",
         description: "استعدوا لإطلاق Midad Beta! أدوات رائعة ومفاتيح قوية وخدمات برمجية متقدمة ومعقدة، قريباً.",
         category: "قريباً"
-      }
+      },
+{
+  title: "مؤتمر Alislamiah Geloty",
+  description: "ترقبوا مؤتمر Alislamiah Geloty، الذي سيُقام قريباً على الساعة 18:30.",
+  category: "مؤتمر قريباً"
+},
     ]
   },
 
@@ -300,7 +310,12 @@ const translations = {
         title: "Le lancement de Midad Beta approche",
         description: "Préparez-vous pour Midad Beta ! Des outils impressionnants, des fonctionnalités puissantes et des services de programmation avancés arrivent bientôt.",
         category: "BIENTÔT DISPONIBLE"
-      }
+      },
+{
+  title: "Conférence Alislamiah Geloty",
+  description: "Restez à l'écoute pour la conférence Alislamiah Geloty, qui aura bientôt lieu à 18h30.",
+  category: "CONFÉRENCE À VENIR"
+},
     ]
   }
 };
