@@ -213,109 +213,125 @@ body{
 
 <script>
 
+
 const translations = {
   en: {
     tag: "ALISLAMIAH NETWORK",
     heading: "Latest Events & Announcements",
-    subtitle: "Discover the latest launches, updates and innovations across Alislamiah.",
+    subtitle: "Discover the latest conferences, events, launches and innovations across Alislamiah.",
     footer: "© Alislamiah Network — All Rights Reserved",
 
     events: [
       {
+        image: "5.png",
+        title: "Alislamiah Geloty Conference",
+        description: "Stay tuned for the Alislamiah Geloty Conference, coming soon at 6:30 PM.",
+        category: "UPCOMING CONFERENCE"
+      },
+      {
+        image: "1.png",
         title: "New On Alislamiah AI Browser",
         description: "Try Ask Gemalot in Alislamiah AI Browser and summarize webpages. Discover a smarter browsing experience with AI-powered assistance.",
         category: "NEW FEATURE"
       },
       {
+        image: "2.png",
         title: "Alislamiah launches GemalotGo AI model",
         description: "The Alislamiah network introduces GemalotGo, its powerful AI model designed for developers and programmers, available through Alislamiah API Studio.",
         category: "AI & DEVELOPMENT"
       },
       {
+        image: "3.png",
         title: "Coming Soon: Eisen Calculator",
         description: "An upcoming update will introduce Eisen Calculator, bringing new calculation tools and features to the Alislamiah ecosystem.",
         category: "UPCOMING UPDATE"
       },
       {
+        image: "4.png",
         title: "Midad Beta Is Coming Soon",
         description: "Get ready for Midad Beta! Amazing tools, powerful features and advanced programming services are getting closer to launch.",
         category: "COMING SOON"
-      },
-{
-  title: "Alislamiah Geloty Conference",
-  description: "Stay tuned for the Alislamiah Geloty Conference, coming soon at 6:30 PM.",
-  category: "UPCOMING CONFERENCE"
-},
+      }
     ]
   },
 
   ar: {
     tag: "شبكة ALISLAMIAH",
     heading: "آخر الأحداث والإعلانات",
-    subtitle: "اكتشف أحدث الإطلاقات والتحديثات والابتكارات في شبكة Alislamiah.",
+    subtitle: "اكتشف أحدث المؤتمرات والفعاليات والإطلاقات والابتكارات في شبكة Alislamiah.",
     footer: "© شبكة Alislamiah — جميع الحقوق محفوظة",
 
     events: [
       {
+        image: "5.png",
+        title: "مؤتمر Alislamiah Geloty",
+        description: "ترقبوا مؤتمر Alislamiah Geloty، الذي سيُقام قريباً على الساعة 18:30.",
+        category: "مؤتمر قريباً"
+      },
+      {
+        image: "1.png",
         title: "جديد على متصفح Alislamiah AI",
         description: "جرّب Ask Gemalot داخل متصفح Alislamiah AI واستمتع بإمكانية تلخيص صفحات الويب واكتشاف تجربة تصفح أكثر ذكاءً بمساعدة الذكاء الاصطناعي.",
         category: "ميزة جديدة"
       },
       {
+        image: "2.png",
         title: "شبكة Alislamiah تطلق نموذج الذكاء الاصطناعي GemalotGo",
         description: "تقدم شبكة Alislamiah نموذج GemalotGo القوي للذكاء الاصطناعي، والمصمم خصيصاً للمطورين والمبرمجين عبر منصة Alislamiah API Studio.",
         category: "الذكاء الاصطناعي والتطوير"
       },
       {
+        image: "3.png",
         title: "قريباً: Eisen Calculator",
         description: "تحديث قادم سيشمل Eisen Calculator، مع أدوات وخصائص جديدة للحساب ضمن منظومة Alislamiah.",
         category: "تحديث قادم"
       },
       {
+        image: "4.png",
         title: "اقترب موعد إطلاق Midad Beta",
         description: "استعدوا لإطلاق Midad Beta! أدوات رائعة ومفاتيح قوية وخدمات برمجية متقدمة ومعقدة، قريباً.",
         category: "قريباً"
-      },
-{
-  title: "مؤتمر Alislamiah Geloty",
-  description: "ترقبوا مؤتمر Alislamiah Geloty، الذي سيُقام قريباً على الساعة 18:30.",
-  category: "مؤتمر قريباً"
-},
+      }
     ]
   },
 
   fr: {
     tag: "RÉSEAU ALISLAMIAH",
     heading: "Derniers événements et annonces",
-    subtitle: "Découvrez les derniers lancements, mises à jour et innovations d'Alislamiah.",
+    subtitle: "Découvrez les dernières conférences, événements, lancements et innovations d'Alislamiah.",
     footer: "© Réseau Alislamiah — Tous droits réservés",
 
     events: [
       {
+        image: "5.png",
+        title: "Conférence Alislamiah Geloty",
+        description: "Restez à l'écoute pour la conférence Alislamiah Geloty, qui aura bientôt lieu à 18h30.",
+        category: "CONFÉRENCE À VENIR"
+      },
+      {
+        image: "1.png",
         title: "Nouveauté sur Alislamiah AI Browser",
         description: "Essayez Ask Gemalot dans Alislamiah AI Browser et résumez les pages Web. Découvrez une expérience de navigation plus intelligente grâce à l'assistance de l'IA.",
         category: "NOUVELLE FONCTIONNALITÉ"
       },
       {
+        image: "2.png",
         title: "Alislamiah lance le modèle d'IA GemalotGo",
         description: "Le réseau Alislamiah présente GemalotGo, son puissant modèle d'intelligence artificielle conçu pour les développeurs et les programmeurs dans Alislamiah API Studio.",
         category: "IA ET DÉVELOPPEMENT"
       },
       {
+        image: "3.png",
         title: "Bientôt : Eisen Calculator",
         description: "Une prochaine mise à jour intégrera Eisen Calculator, avec de nouveaux outils et fonctionnalités de calcul dans l'écosystème Alislamiah.",
         category: "MISE À JOUR À VENIR"
       },
       {
+        image: "4.png",
         title: "Le lancement de Midad Beta approche",
         description: "Préparez-vous pour Midad Beta ! Des outils impressionnants, des fonctionnalités puissantes et des services de programmation avancés arrivent bientôt.",
         category: "BIENTÔT DISPONIBLE"
-      },
-{
-  title: "Conférence Alislamiah Geloty",
-  description: "Restez à l'écoute pour la conférence Alislamiah Geloty, qui aura bientôt lieu à 18h30.",
-  category: "CONFÉRENCE À VENIR"
-},
+      }
     ]
   }
 };
@@ -334,12 +350,12 @@ function render(lang) {
   document.getElementById("footer").textContent = data.footer;
 
   document.getElementById("events").innerHTML =
-    data.events.map((event, index) => `
+    data.events.map((event) => `
       <article class="event">
 
         <img
           class="event-image"
-          src="${index + 1}.png"
+          src="${event.image}"
           alt="${event.title}"
           loading="lazy"
         >
@@ -364,14 +380,11 @@ function render(lang) {
 // Language selector
 const language = document.getElementById("language");
 
-// Restore saved language
 language.value =
   localStorage.getItem("alislamiah_events_language") || "en";
 
-// Initial rendering
 render(language.value);
 
-// Change language
 language.addEventListener("change", () => {
   const selectedLanguage = language.value;
 
