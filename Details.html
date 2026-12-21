@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
@@ -75,11 +76,43 @@ main{
   margin-bottom:14px;
 }
 
+.title-wrapper{
+  display:flex;
+  align-items:flex-start;
+  gap:12px;
+  margin-bottom:20px;
+}
+
 h1{
   font-size:clamp(26px,5vw,38px);
   line-height:1.5;
-  margin-bottom:20px;
-  scroll-margin-top: 40px; /* مهم حتى لا يختفي العنوان تحت الهيدر */
+  flex:1;
+  scroll-margin-top: 40px;
+}
+
+.share-btn{
+  background:#1a3a5c;
+  border:1px solid #2f6bb5;
+  color:#7ecbff;
+  padding:8px 12px;
+  border-radius:10px;
+  cursor:pointer;
+  font-size:13px;
+  white-space:nowrap;
+  transition:0.2s;
+  margin-top:6px;
+}
+
+.share-btn:hover{
+  background:#2585ff;
+  color:white;
+  border-color:#2585ff;
+}
+
+.share-btn.copied{
+  background:#1a7a4c;
+  border-color:#2ecc71;
+  color:#fff;
 }
 
 .conference-image{
@@ -197,6 +230,10 @@ footer{
   main{padding:25px 15px 45px}
   .description{padding:20px}
   header{padding:20px 15px}
+  .title-wrapper{
+    flex-direction:column;
+    gap:10px;
+  }
 }
 </style>
 </head>
@@ -217,10 +254,14 @@ footer{
 
     <div class="page-label">OFFICIAL CONFERENCE</div>
 
-    <!-- العنوان الكبير الآن له ID خاص وقابل للمشاركة -->
-    <h1 id="Geloty">
-      مؤتمر Alislamiah Geloty — التغطية الكاملة لتحديثات منظومة Alislamiah 465
-    </h1>
+    <div class="title-wrapper">
+      <h1 id="Geloty">
+        مؤتمر Alislamiah Geloty — التغطية الكاملة لتحديثات منظومة Alislamiah 465
+      </h1>
+      <button class="share-btn" onclick="copyShareLink(this)">
+        📎 مشاركة
+      </button>
+    </div>
 
     <img
       class="conference-image"
@@ -335,6 +376,23 @@ footer{
 </footer>
 
 <script>
+function copyShareLink(btn){
+  const url = window.location.origin + window.location.pathname + "#Geloty";
+  
+  navigator.clipboard.writeText(url).then(() => {
+    btn.innerText = "✓ تم النسخ";
+    btn.classList.add("copied");
+    
+    setTimeout(() => {
+      btn.innerText = "📎 مشاركة";
+      btn.classList.remove("copied");
+    }, 2000);
+  }).catch(() => {
+    // fallback
+    prompt("انسخ الرابط:", url);
+  });
+}
+
 window.addEventListener("load", function(){
   if(window.location.hash === "#Geloty"){
     const target = document.getElementById("Geloty");
