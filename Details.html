@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
@@ -154,7 +153,7 @@ h1{
 }
 
 .description ul{
-  padding-right:22px;
+  padding-inline-start:22px;
   color:#c3d3e6;
   line-height:2;
 }
@@ -243,8 +242,8 @@ footer{
 <header>
   <img src="Alislamiah-Events.png" alt="Alislamiah Events">
   <div>
-    <h2>Alislamiah Events</h2>
-    <p>Official Conferences & Events</p>
+    <h2 id="header-title">Alislamiah Events</h2>
+    <p id="header-subtitle">Official Conferences & Events</p>
   </div>
 </header>
 
@@ -252,14 +251,12 @@ footer{
 
   <section class="conference">
 
-    <div class="page-label">OFFICIAL CONFERENCE</div>
+    <div class="page-label" id="page-label">OFFICIAL CONFERENCE</div>
 
     <div class="title-wrapper">
-      <h1 id="Geloty">
-        مؤتمر Alislamiah Geloty — التغطية الكاملة لتحديثات منظومة Alislamiah 465
-      </h1>
-      <button class="share-btn" onclick="copyShareLink(this)">
-        📎 مشاركة
+      <h1 id="Geloty"></h1>
+      <button class="share-btn" id="share-btn" onclick="copyShareLink(this)">
+        📎 Share
       </button>
     </div>
 
@@ -267,89 +264,10 @@ footer{
       class="conference-image"
       src="5.png"
       alt="Alislamiah Geloty Conference"
+      id="conference-image"
     >
 
-    <div class="description">
-
-      <p>
-        يُعدّ مؤتمر Alislamiah Geloty الحدث السنوي الرسمي لشبكة الإسلامية
-        (Alislamiah Network)، والذي يُبث سنويًا في 20 ديسمبر لاستعراض أبرز
-        التحديثات الحالية والمستقبلية لتطبيقات وأدوات منظومة Alislamiah 465
-        عبر منصة Alislamiah Events.
-      </p>
-
-      <p>
-        يقدّم الفيديو نظرة مركّزة وسريعة على الجيل الجديد من الأدوات البرمجية
-        والذكاء الاصطناعي والخدمات السحابية التي تطورها الشبكة للمستخدمين
-        والمطورين والمؤسسات، مع إبراز التطبيقات والمنصات التالية:
-      </p>
-
-      <h2>محاور المؤتمر</h2>
-
-      <h3>1. الافتتاحية وتقديم منصة Alislamiah Events</h3>
-      <ul>
-        <li>
-          استعراض هوية المؤتمر تحت مظلة Alislamiah Network وAlislamiah Events.
-        </li>
-        <li>
-          الإعلان عن إطلاق تطبيق Alislamiah Events لنظام Android،
-          لمتابعة الفعاليات والمواعيد.
-        </li>
-      </ul>
-
-      <h3>2. الذكاء الاصطناعي وبناء النماذج — GemalotGo وAlislamiah API Studio</h3>
-      <ul>
-        <li>
-          تقديم GemalotGo ضمن Alislamiah API Studio كخطوة لتعزيز أدوات
-          التطوير والذكاء الاصطناعي.
-        </li>
-        <li>
-          استعراض واجهات برمجية وتجارب بناء تفاعلية مثل نماذج توليد المواقع
-          والتطبيقات والبحث والملخصات وتوليد مفاتيح API، تحت رؤية تطوير محلية
-          ومجانية للمطورين.
-        </li>
-      </ul>
-
-      <h3>3. التحديث العلمي والرياضي — Eisen Calculator</h3>
-      <ul>
-        <li>
-          تقديم النسخة المحدّثة من Eisen Calculator مع تركيز على حسابات
-          المثلثات المتقدمة.
-        </li>
-        <li>
-          استعراض الدوال sin وcos وtan وcot وsec وcsc،
-          مع الرسوم البيانية وتجربة استخدام أسرع.
-        </li>
-      </ul>
-
-      <h3>4. البنية التحتية للمطورين والمؤسسات — Midad Beta</h3>
-      <ul>
-        <li>
-          تقديم أداة محدّثة للمطورين والمبرمجين والمؤسسات.
-        </li>
-        <li>
-          إدارة مفاتيح API معقدة وآمنة وخدمات سحابية متقدمة وقابلة للتوسع
-          لبناء المشاريع والتطبيقات والألعاب.
-        </li>
-      </ul>
-
-      <h3>5. المواعيد والمنصات المرجعية للمتابعة</h3>
-      <ul>
-        <li>
-          الموعد السنوي للمؤتمر هو 20 ديسمبر من كل عام لعرض مستجدات
-          Alislamiah 465.
-        </li>
-        <li>
-          منصة الفعاليات:
-          Alislamiah.github.io/Alislamiah-Events
-        </li>
-        <li>
-          ندعوكم إلى الاشتراك في القناة وتفعيل الجرس والإعجاب والمشاركة
-          لمتابعة الحلقات والتغطيات اللاحقة.
-        </li>
-      </ul>
-
-    </div>
+    <div class="description" id="description"></div>
 
     <a
       class="watch-card"
@@ -360,8 +278,8 @@ footer{
       <div class="watch-left">
         <div class="play">▶</div>
         <div>
-          <h3>Watch Event</h3>
-          <p>Watch the Alislamiah Geloty Conference</p>
+          <h3 id="watch-title">Watch Event</h3>
+          <p id="watch-subtitle">Watch the Alislamiah Geloty Conference</p>
         </div>
       </div>
       <span class="arrow">↗</span>
@@ -371,27 +289,221 @@ footer{
 
 </main>
 
-<footer>
-  Alislamiah Network · جميع الحقوق محفوظة
-</footer>
+<footer id="footer">Alislamiah Network · All Rights Reserved</footer>
 
 <script>
-function copyShareLink(btn){
+const translations = {
+
+  en: {
+    dir: "ltr",
+    headerTitle: "Alislamiah Events",
+    headerSubtitle: "Official Conferences & Events",
+    pageLabel: "OFFICIAL CONFERENCE",
+    title: "Alislamiah Geloty Conference — Full Coverage of Alislamiah 465 Updates",
+    share: "📎 Share",
+    copied: "✓ Copied",
+    imageAlt: "Alislamiah Geloty Conference",
+    description: `
+      <p>
+        The Alislamiah Geloty Conference is the official annual event of the Alislamiah Network, broadcast every year on December 20 to showcase the latest and upcoming updates of the Alislamiah 465 ecosystem through the Alislamiah Events platform.
+      </p>
+      <p>
+        The video provides a focused and quick overview of the new generation of software tools, artificial intelligence, and cloud services developed by the network for users, developers, and institutions, highlighting the following applications and platforms:
+      </p>
+
+      <h2>Conference Topics</h2>
+
+      <h3>1. Opening & Introducing Alislamiah Events Platform</h3>
+      <ul>
+        <li>Presenting the conference identity under the Alislamiah Network and Alislamiah Events.</li>
+        <li>Announcing the launch of the Alislamiah Events Android app to follow events and schedules.</li>
+      </ul>
+
+      <h3>2. Artificial Intelligence & Model Building — GemalotGo & Alislamiah API Studio</h3>
+      <ul>
+        <li>Introducing GemalotGo within Alislamiah API Studio as a step to enhance development and AI tools.</li>
+        <li>Showcasing programming interfaces and interactive building experiences such as website generation, apps, search, summaries, and API key generation, under a local and free vision for developers.</li>
+      </ul>
+
+      <h3>3. Scientific & Mathematical Update — Eisen Calculator</h3>
+      <ul>
+        <li>Presenting the updated version of Eisen Calculator with a focus on advanced trigonometry calculations.</li>
+        <li>Showcasing the functions sin, cos, tan, cot, sec, and csc, along with graphs and a faster user experience.</li>
+      </ul>
+
+      <h3>4. Infrastructure for Developers & Institutions — Midad Beta</h3>
+      <ul>
+        <li>Introducing an updated tool for developers, programmers, and institutions.</li>
+        <li>Managing complex and secure API keys, along with advanced and scalable cloud services for building projects, applications, and games.</li>
+      </ul>
+
+      <h3>5. Dates & Reference Platforms to Follow</h3>
+      <ul>
+        <li>The annual conference date is December 20 every year to present Alislamiah 465 updates.</li>
+        <li>Events platform: Alislamiah.github.io/Alislamiah-Events</li>
+        <li>We invite you to subscribe to the channel, activate the bell, like and share to follow upcoming episodes and coverage.</li>
+      </ul>
+    `,
+    watchTitle: "Watch Event",
+    watchSubtitle: "Watch the Alislamiah Geloty Conference",
+    footer: "Alislamiah Network · All Rights Reserved"
+  },
+
+  ar: {
+    dir: "rtl",
+    headerTitle: "Alislamiah Events",
+    headerSubtitle: "المؤتمرات والفعاليات الرسمية",
+    pageLabel: "مؤتمر رسمي",
+    title: "مؤتمر Alislamiah Geloty — التغطية الكاملة لتحديثات منظومة Alislamiah 465",
+    share: "📎 مشاركة",
+    copied: "✓ تم النسخ",
+    imageAlt: "مؤتمر Alislamiah Geloty",
+    description: `
+      <p>
+        يُعدّ مؤتمر Alislamiah Geloty الحدث السنوي الرسمي لشبكة الإسلامية
+        (Alislamiah Network)، والذي يُبث سنويًا في 20 ديسمبر لاستعراض أبرز
+        التحديثات الحالية والمستقبلية لتطبيقات وأدوات منظومة Alislamiah 465
+        عبر منصة Alislamiah Events.
+      </p>
+      <p>
+        يقدّم الفيديو نظرة مركّزة وسريعة على الجيل الجديد من الأدوات البرمجية
+        والذكاء الاصطناعي والخدمات السحابية التي تطورها الشبكة للمستخدمين
+        والمطورين والمؤسسات، مع إبراز التطبيقات والمنصات التالية:
+      </p>
+
+      <h2>محاور المؤتمر</h2>
+
+      <h3>1. الافتتاحية وتقديم منصة Alislamiah Events</h3>
+      <ul>
+        <li>استعراض هوية المؤتمر تحت مظلة Alislamiah Network وAlislamiah Events.</li>
+        <li>الإعلان عن إطلاق تطبيق Alislamiah Events لنظام Android، لمتابعة الفعاليات والمواعيد.</li>
+      </ul>
+
+      <h3>2. الذكاء الاصطناعي وبناء النماذج — GemalotGo وAlislamiah API Studio</h3>
+      <ul>
+        <li>تقديم GemalotGo ضمن Alislamiah API Studio كخطوة لتعزيز أدوات التطوير والذكاء الاصطناعي.</li>
+        <li>استعراض واجهات برمجية وتجارب بناء تفاعلية مثل نماذج توليد المواقع والتطبيقات والبحث والملخصات وتوليد مفاتيح API، تحت رؤية تطوير محلية ومجانية للمطورين.</li>
+      </ul>
+
+      <h3>3. التحديث العلمي والرياضي — Eisen Calculator</h3>
+      <ul>
+        <li>تقديم النسخة المحدّثة من Eisen Calculator مع تركيز على حسابات المثلثات المتقدمة.</li>
+        <li>استعراض الدوال sin وcos وtan وcot وsec وcsc، مع الرسوم البيانية وتجربة استخدام أسرع.</li>
+      </ul>
+
+      <h3>4. البنية التحتية للمطورين والمؤسسات — Midad Beta</h3>
+      <ul>
+        <li>تقديم أداة محدّثة للمطورين والمبرمجين والمؤسسات.</li>
+        <li>إدارة مفاتيح API معقدة وآمنة وخدمات سحابية متقدمة وقابلة للتوسع لبناء المشاريع والتطبيقات والألعاب.</li>
+      </ul>
+
+      <h3>5. المواعيد والمنصات المرجعية للمتابعة</h3>
+      <ul>
+        <li>الموعد السنوي للمؤتمر هو 20 ديسمبر من كل عام لعرض مستجدات Alislamiah 465.</li>
+        <li>منصة الفعاليات: Alislamiah.github.io/Alislamiah-Events</li>
+        <li>ندعوكم إلى الاشتراك في القناة وتفعيل الجرس والإعجاب والمشاركة لمتابعة الحلقات والتغطيات اللاحقة.</li>
+      </ul>
+    `,
+    watchTitle: "مشاهدة الحدث",
+    watchSubtitle: "شاهد مؤتمر Alislamiah Geloty",
+    footer: "Alislamiah Network · جميع الحقوق محفوظة"
+  },
+
+  fr: {
+    dir: "ltr",
+    headerTitle: "Alislamiah Events",
+    headerSubtitle: "Conférences & Événements Officiels",
+    pageLabel: "CONFÉRENCE OFFICIELLE",
+    title: "Conférence Alislamiah Geloty — Couverture complète des mises à jour d'Alislamiah 465",
+    share: "📎 Partager",
+    copied: "✓ Copié",
+    imageAlt: "Conférence Alislamiah Geloty",
+    description: `
+      <p>
+        La conférence Alislamiah Geloty est l'événement annuel officiel du réseau Alislamiah Network, diffusé chaque année le 20 décembre pour présenter les dernières et prochaines mises à jour de l'écosystème Alislamiah 465 via la plateforme Alislamiah Events.
+      </p>
+      <p>
+        La vidéo offre un aperçu concentré et rapide de la nouvelle génération d'outils logiciels, d'intelligence artificielle et de services cloud développés par le réseau pour les utilisateurs, les développeurs et les institutions, en mettant en avant les applications et plateformes suivantes :
+      </p>
+
+      <h2>Thèmes de la conférence</h2>
+
+      <h3>1. Ouverture et présentation de la plateforme Alislamiah Events</h3>
+      <ul>
+        <li>Présentation de l'identité de la conférence sous le réseau Alislamiah Network et Alislamiah Events.</li>
+        <li>Annonce du lancement de l'application Alislamiah Events pour Android, afin de suivre les événements et les calendriers.</li>
+      </ul>
+
+      <h3>2. Intelligence artificielle et construction de modèles — GemalotGo & Alislamiah API Studio</h3>
+      <ul>
+        <li>Présentation de GemalotGo au sein d'Alislamiah API Studio comme une étape pour renforcer les outils de développement et d'IA.</li>
+        <li>Présentation d'interfaces de programmation et d'expériences de construction interactives telles que la génération de sites web, d'applications, la recherche, les résumés et la génération de clés API, sous une vision de développement locale et gratuite pour les développeurs.</li>
+      </ul>
+
+      <h3>3. Mise à jour scientifique et mathématique — Eisen Calculator</h3>
+      <ul>
+        <li>Présentation de la version mise à jour d'Eisen Calculator avec un focus sur les calculs de trigonométrie avancée.</li>
+        <li>Présentation des fonctions sin, cos, tan, cot, sec et csc, ainsi que des graphiques et une expérience utilisateur plus rapide.</li>
+      </ul>
+
+      <h3>4. Infrastructure pour développeurs et institutions — Midad Beta</h3>
+      <ul>
+        <li>Présentation d'un outil mis à jour pour les développeurs, programmeurs et institutions.</li>
+        <li>Gestion de clés API complexes et sécurisées, ainsi que de services cloud avancés et évolutifs pour construire des projets, applications et jeux.</li>
+      </ul>
+
+      <h3>5. Dates et plateformes de référence à suivre</h3>
+      <ul>
+        <li>La date annuelle de la conférence est le 20 décembre de chaque année pour présenter les nouveautés d'Alislamiah 465.</li>
+        <li>Plateforme des événements : Alislamiah.github.io/Alislamiah-Events</li>
+        <li>Nous vous invitons à vous abonner à la chaîne, activer la cloche, aimer et partager pour suivre les prochains épisodes et couvertures.</li>
+      </ul>
+    `,
+    watchTitle: "Regarder l'événement",
+    watchSubtitle: "Regardez la conférence Alislamiah Geloty",
+    footer: "Alislamiah Network · Tous droits réservés"
+  }
+};
+
+function render(lang) {
+  const data = translations[lang] || translations.en;
+
+  document.documentElement.lang = lang;
+  document.documentElement.dir = data.dir;
+
+  document.getElementById("header-title").textContent = data.headerTitle;
+  document.getElementById("header-subtitle").textContent = data.headerSubtitle;
+  document.getElementById("page-label").textContent = data.pageLabel;
+  document.getElementById("Geloty").textContent = data.title;
+  document.getElementById("share-btn").textContent = data.share;
+  document.getElementById("conference-image").alt = data.imageAlt;
+  document.getElementById("description").innerHTML = data.description;
+  document.getElementById("watch-title").textContent = data.watchTitle;
+  document.getElementById("watch-subtitle").textContent = data.watchSubtitle;
+  document.getElementById("footer").textContent = data.footer;
+}
+
+function copyShareLink(btn) {
+  const lang = localStorage.getItem("alislamiah_events_language") || "en";
+  const data = translations[lang] || translations.en;
   const url = window.location.origin + window.location.pathname + "#Geloty";
-  
+
   navigator.clipboard.writeText(url).then(() => {
-    btn.innerText = "✓ تم النسخ";
+    btn.innerText = data.copied;
     btn.classList.add("copied");
-    
+
     setTimeout(() => {
-      btn.innerText = "📎 مشاركة";
+      btn.innerText = data.share;
       btn.classList.remove("copied");
     }, 2000);
   }).catch(() => {
-    // fallback
-    prompt("انسخ الرابط:", url);
+    prompt("Copy link:", url);
   });
 }
+
+// قراءة اللغة المختارة من الصفحة الرئيسية
+const selectedLang = localStorage.getItem("alislamiah_events_language") || "en";
+render(selectedLang);
 
 window.addEventListener("load", function(){
   if(window.location.hash === "#Geloty"){
